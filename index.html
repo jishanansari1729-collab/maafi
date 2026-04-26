@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry Alnaaz</title>
+<style>
+  body { margin: 0; padding: 0; background-color: #fdf2f2; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; font-family: sans-serif; text-align: center; }
+  .character-container { margin-bottom: 20px; }
+  /* Video ki styling */
+  video { width: 220px; height: 220px; object-fit: cover; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+  .message { font-size: 19px; color: #333; padding: 25px; background: white; border-radius: 20px; box-shadow: 0 8px 20px rgba(0,0,0,0.05); margin: 20px; width: 85%; max-width: 500px; border: 1px solid #fee2e2; }
+  .btn { background: #ff4d4d; color: white; border: none; padding: 15px 30px; font-size: 17px; border-radius: 30px; cursor: pointer; box-shadow: 0 5px 15px rgba(255, 77, 77, 0.3); font-weight: bold; margin-top: 10px; }
+  .ending-text { font-size: 15px; color: #888; margin-top: 25px; font-style: italic; }
+</style>
+</head>
+<body>
+  <div class="character-container">
+    <video id="catVideo" autoplay loop muted playsinline>
+      <source src="cat.mp4" type="video/mp4">
+    </video>
+  </div>
+  
+  <div class="message">
+    <h2 style="color: #e11d48; margin-top: 0;">Maaf kar dijiye madam 🥲</h2>
+    <p>Maan jaaiye Alnaaz, maaf kar do. Tumhari narazgi jayaz hai, maan jaao🥹.</p>
+  </div>
+  
+  <button class="btn" id="playBtn">Listen to this ❤️</button>
+  
+  <p class="ending-text">abhi itna hi kar paye hai maan jaaiye Alnaaz 🥹</p>
+
+  <audio id="myAudio" loop>
+    <source src="song.mp3" type="audio/mpeg">
+  </audio>
+  
+  <script>
+    const playButton = document.getElementById('playBtn');
+    const audio = document.getElementById("myAudio");
+
+    playButton.addEventListener('click', function() { 
+      if (audio.paused) {
+        audio.play(); 
+        this.innerText = "Ab toh maan jao? 🎶";
+      }
+    });
+  </script>
+</body>
+</html>
